@@ -2,45 +2,37 @@
 
 # 
 
-# \## Description
-
-# Une application web simple permettant de gérer
-
-# les informations des étudiants.
-
-# 
-
-# \## Fonctionnalités
-
-# \- Afficher les étudiants
-
-# \- Ajouter un étudiant
-
-# \- Modifier un étudiant
-
-# \- Supprimer un étudiant
+# Petite application web permettant d'afficher une liste d'étudiants.
 
 # 
 
 # \## Technologies
 
-# \- HTML
+# \- HTML5
 
-# \- CSS
+# \- CSS3
 
 # \- JavaScript
 
 # 
 
-# \## Installation
+# \## Structure
 
-# Cloner le dépôt :
+# \- `index.html` : structure de la page
+
+# \- `style.css` : mise en forme
+
+# \- `script.js` : affichage des étudiants
 
 # 
 
-# git clone https://github.com/YASSBELAB/gestion-etudiants.git
+# \## Lancement
+
+# Ouvrir `index.html` dans un navigateur.
 
 # 
 
-# Ouvrir index.html dans un navigateur.
+# \## Auteur
+
+# yass bee
 

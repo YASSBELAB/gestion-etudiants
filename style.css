@@ -1,4 +1,5 @@
 
+/* General page styling */
 body {
     font-family: Arial, sans-serif;
     background: #f4f6f8;
@@ -6,6 +7,7 @@ body {
     padding: 30px;
 }
 
+/* Main container */
 .container {
     max-width: 800px;
     margin: auto;
@@ -14,10 +16,39 @@ body {
     border-radius: 8px;
 }
 
+/* Page title */
 h1 {
     color: #17365d;
 }
 
+/* Student form */
+form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+/* Form inputs and button */
+input, button {
+    padding: 10px;
+    border: 1px solid #cbd3dc;
+    border-radius: 4px;
+}
+
+/* Add student button */
+button {
+    background: #2f5597;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #17365d;
+}
+
+/* Student table */
 table {
     width: 100%;
     border-collapse: collapse;
@@ -30,6 +61,7 @@ th, td {
     text-align: left;
 }
 
+/* Table header */
 th {
     background: #e8eff7;
 }

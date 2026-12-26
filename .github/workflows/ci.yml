@@ -1,0 +1,26 @@
+﻿name: Verification du projet
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verification:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Recuperer le code
+        uses: actions/checkout@v4
+
+      - name: Verifier les fichiers
+        run: |
+          test -f index.html
+          test -f style.css
+          test -f script.js
+          test -f README.md
+          test -f .gitignore
+
+      - name: Verification terminee
+        run: echo "Tous les fichiers sont presents."

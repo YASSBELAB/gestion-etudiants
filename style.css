@@ -65,3 +65,18 @@ th, td {
 th {
     background: #e8eff7;
 }
+
+
+/* Bouton de suppression */
+.delete-btn {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: #b02a37;
+}

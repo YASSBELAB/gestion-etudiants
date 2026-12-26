@@ -8,13 +8,24 @@ function displayStudents() {
   const studentList = document.getElementById("student-list");
   studentList.innerHTML = "";
 
-  students.forEach(student => {
+  students.forEach((student, index) => {
     const row = document.createElement("tr");
-    row.innerHTML = `<td>${student.nom}</td><td>${student.prenom}</td>`;
+
+    row.innerHTML = `
+      <td>${student.nom}</td>
+      <td>${student.prenom}</td>
+      <td>
+        <button type="button" class="delete-btn" data-index="${index}">
+          Supprimer
+        </button>
+      </td>
+    `;
+
     studentList.appendChild(row);
   });
 }
 
+// Ajouter un étudiant
 document.getElementById("student-form").addEventListener("submit", function(event) {
   event.preventDefault();
 
@@ -26,6 +37,17 @@ document.getElementById("student-form").addEventListener("submit", function(even
 
   displayStudents();
   this.reset();
+});
+
+// Supprimer un étudiant
+document.getElementById("student-list").addEventListener("click", function(event) {
+  if (event.target.classList.contains("delete-btn")) {
+    const index = Number(event.target.dataset.index);
+
+    students.splice(index, 1);
+
+    displayStudents();
+  }
 });
 
 displayStudents();

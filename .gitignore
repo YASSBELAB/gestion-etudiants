@@ -1,14 +1,10 @@
-# Dependencies
+
 node_modules/
-
-# Environment variables
+*.log
+*.tmp
 .env
-
-# IDE files
-.vscode/
-.idea/
-
-# Operating system
+.env.local
 .DS_Store
 Thumbs.db
-desktop.ininotepad README.md
+.vscode/
+.idea/
